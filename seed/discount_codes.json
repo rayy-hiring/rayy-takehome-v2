@@ -1,0 +1,36 @@
+{
+  "codes": [
+    {
+      "code": "CLUB13",
+      "percent_off_bps": 1300,
+      "cap_paise": 20000,
+      "expires_in_days": 30,
+      "partner_share_bps": 6000,
+      "rayy_share_bps": 4000
+    },
+    {
+      "code": "BLAST47",
+      "percent_off_bps": 4700,
+      "cap_paise": 3050,
+      "expires_in_days": 30,
+      "partner_share_bps": 7500,
+      "rayy_share_bps": 2500
+    },
+    {
+      "code": "EARLY26",
+      "percent_off_bps": 2600,
+      "cap_paise": 12800,
+      "expires_in_days": -1,
+      "partner_share_bps": 5500,
+      "rayy_share_bps": 4500
+    },
+    {
+      "code": "HI5",
+      "percent_off_bps": 500,
+      "cap_paise": 15000,
+      "expires_in_days": 30,
+      "partner_share_bps": 6500,
+      "rayy_share_bps": 3500
+    }
+  ]
+}
